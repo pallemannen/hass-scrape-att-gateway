@@ -1,10 +1,10 @@
 # hass-scrape-att-gateway
 
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?category=Integration&repository=hass-scrape-att-gateway&owner=pallemannen)
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=pallemannen&repository=hass-scrape-att-gateway&category=integration)
 
 A Home Assistant integration for monitoring an AT&T Internet Gateway (e.g. BGW320-series): connection status, uptime, last reboot, IP/IPv6 addresses, DNS servers, and traffic counters.
 
-**Uses Home Assistant's built-in `scrape`/`rest` integrations under the hood** to fetch and parse the gateway's status pages - no separate HACS dependency to install, unlike some other gateway integrations.
+**Uses Home Assistant's built-in `scrape`/`rest` integrations under the hood** to fetch and parse the gateway's status pages - no separate Marketplace dependency to install, unlike some other gateway integrations.
 
 ## Gateway compatibility
 
@@ -12,8 +12,8 @@ Developed and tested against a BGW320-500 running firmware 6.34.7. Most of the g
 
 ## Installation
 
-1. Add this repository to HACS as a custom repository (category "Integration"), then install "AT&T Gateway".
-2. Restart Home Assistant.
+1. In Home Assistant, go to **Settings → Marketplace** and select **Add from link** in the upper-right corner. Enter `https://github.com/pallemannen/hass-scrape-att-gateway` and select **Add**. (This needs a GitHub account connected to the Marketplace, see [Custom repositories](https://www.home-assistant.io/integrations/marketplace/#custom-repositories).)
+2. Open "AT&T Gateway" in the list, install it, and restart Home Assistant.
 3. Go to **Settings → Devices & Services → Add Integration**, search for "AT&T Gateway", and fill in:
    - **Gateway IP address** (defaults to `192.168.1.254` - change it if yours is different)
    - **Device name** (defaults to `AT&T Gateway` - change it if you want something else)
@@ -55,9 +55,9 @@ No YAML editing or manually edited config files needed - everything is set up th
 
 All of these are created automatically when you set up the integration - nothing extra to configure.
 
-## HACS
+## Home Assistant before 2026.11
 
-More info about HACS can be found at https://www.hacs.xyz/
+The Marketplace came with Home Assistant 2026.11, where it replaces HACS. On an older version, install this with [HACS](https://www.hacs.xyz/) instead.
 
 ## Credits
 
